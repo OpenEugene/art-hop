@@ -14,6 +14,7 @@
       <h3>{% if entry.stop %}<span class="stop">{{ entry.stop }}</span> {% endif %}<a href="{{ vp.url | relative_url }}">{{ vtitle }}</a></h3>
       {% if entry.address and entry.address != "" %}<p class="meta">{{ entry.address }}</p>{% endif %}
       {% if entry.hours and entry.hours != "" %}<p class="meta">Open {{ entry.hours }}</p>{% endif %}
+      {% if entry.hours contains "Sat & Sun" %}<p class="meta"><img src="{{ '/.attachments/peppermint.png' | relative_url }}" alt="" width="18" height="18" style="vertical-align:-3px"> <strong>Open both Saturday and Sunday</strong></p>{% elsif entry.hours contains "Sun closed" %}<p class="meta"><strong>Saturday only</strong></p>{% endif %}
     </div>
     <div class="blurb">
       {% if entry.note %}<p class="note">{{ entry.note }}</p>{% endif %}

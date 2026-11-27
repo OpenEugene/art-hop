@@ -12,8 +12,10 @@ Join us for two days of holiday magic, featuring local artists and makers, one-o
 
 Wander from venue to venue, discover incredible local talent, find treasures for everyone on your list, and soak up the joyful spirit of the season!
 
+![Two makers in holiday hats holding art prints and wrapped gifts](.attachments/wwf-intro-photo.jpg)
+
 **When:** Saturday & Sunday, December 5 & 6, 2026, 11am to 5pm both days
-**Where:** throughout Eugene's Warehouse District
+**Where:** Viking Brewing, Hot Tees, The Oblivion Gallery, Caffe Pacori, Blunt Graffix, and Curious Collective, throughout Eugene's Warehouse District
 
 Bring your friends, bring your family, and come make a little holiday magic with us!
 
@@ -58,6 +60,14 @@ Explore the imaginative world of Oblivion Gallery, featuring sculptural works by
 Discover Curious Collective, a multidisciplinary creative workspace where woodworking, photography, jewelry, costuming, and imaginative design come together. Meet the makers, explore their creative space, and discover one-of-a-kind holiday gifts during Winter Wonderfest!
 
 More Art Hop stops are open on Saturday, including Eugene Textile Center, Eugene Makerspace, Spetzler Designs, and Westish, home of the Open Eugene Holiday Gathering. See the [Map](Map.md) page for the full December list with hours and directions.
+
+## Posters
+
+![Winter Wonderfest featured venues and makers poster](.attachments/wwf-venues-and-makers.jpg)
+
+Pixie Honey presents the Pixie Traveling Medicine Show on Saturday, December 5: vending at the Art Hop Market from 11am to 8pm, then Bee Magic at Manifestation (3675 W 1st Ave, Eugene) from 6pm to 10pm, with music by Susanna & the Global Jazz All Stars.
+
+![Pixie Traveling Medicine Show poster, December 5, Eugene](.attachments/pixie-traveling-medicine-show.jpg)
 
 ![QR code for this page](.attachments/winter-wonderfest-qr.png)
 
