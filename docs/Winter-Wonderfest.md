@@ -4,9 +4,60 @@
 
 ![Winter Wonderfest poster](.attachments/winter-wonderfest.jpg)
 
-Stay tuned for announcements and info about the Winter Wonderfest! A winter market collaboration between Shanna Trumbly and The Art Hop.
+**A Warehouse-Wide Art Hop & Makers Market!**
 
-December 5-6, 11am-5pm, throughout the Warehouse District. This page will be updated with the December map and more details as they are announced.
+Come celebrate the season with us as Eugene's Warehouse District transforms into a festive wonderland of art, creativity, community, and holiday cheer!
+
+Join us for two days of holiday magic, featuring local artists and makers, one-of-a-kind gifts, festive shopping, live music, delicious food, and plenty of merriment!
+
+Wander from venue to venue, discover incredible local talent, find treasures for everyone on your list, and soak up the joyful spirit of the season!
+
+**When:** Saturday & Sunday, December 5 & 6, 2026, 11am to 5pm both days
+**Where:** throughout Eugene's Warehouse District
+
+Bring your friends, bring your family, and come make a little holiday magic with us!
+
+Shop local. Celebrate art. Support makers. Gather in community.
+
+## The venues
+
+### [Viking Brewing](Venues/Viking-Brewing.md)
+
+520 Commercial St., Eugene
+
+Enjoy two festive days of holiday shopping with 22 local artists and makers, live music, delicious food, craft brews, and a FREE photo booth complete with festive props for friends and family to enjoy!
+
+### [Blunt Graffix](Venues/Blunt-Graffix.md)
+
+3709 W 1st Ave, Eugene, OR
+
+Explore the vibrant world of Blunt Graffix, an independent screen-printing studio known for bold pop-culture imagery, collectible prints and experimental printmaking. For both days of Winter Wonderfest, the studio will be joined by nine other incredible artists and makers offering an eclectic selection of art, handcrafted goods and one-of-a-kind holiday gifts.
+
+### [Caffe Pacori](Venues/Caffe-Pacori.md)
+
+255 Wallis Street, Suite 3, Eugene
+
+Step inside Caffè Pacori, a wonderfully eclectic coffee roastery filled with vintage toys, local art, free arcade games, and nostalgic charm. Come warm up with a hot beverage, grab a bite to eat, and discover unique holiday treasures from eight talented local artists and makers!
+
+### [Hot Tees](Venues/Hot-Tees.md)
+
+Saturday only, December 5 · 2633 Roosevelt Blvd, Eugene
+
+Bring the whole family for some festive DIY fun! Hot Tees is partnering with CreativiTee out of Salem for a special, Saturday-only creative experience. Create your own personalized stockings, holiday hats, and shirts using real, hand-cut screen-printed ink. All ages and skill levels are welcome. Come make something special, get creative, and leave with something uniquely yours!
+
+### [The Oblivion Gallery](Venues/The-Oblivion-Gallery.md)
+
+3925 Cross Street, Eugene
+
+Explore the imaginative world of Oblivion Gallery, featuring sculptural works by Jud Turner and Renee Mahni, alongside special guest artist Erin Williamson. Gather around the fire pit for s'more-making and a little holiday magic the whole family can enjoy!
+
+### [Curious Collective](Venues/Curious-Collective.md)
+
+1090 Bailey Hill Rd, Ste I, Eugene
+
+Discover Curious Collective, a multidisciplinary creative workspace where woodworking, photography, jewelry, costuming, and imaginative design come together. Meet the makers, explore their creative space, and discover one-of-a-kind holiday gifts during Winter Wonderfest!
+
+More Art Hop stops are open on Saturday, including Eugene Textile Center, Eugene Makerspace, Spetzler Designs, and Westish, home of the Open Eugene Holiday Gathering. See the [Map](Map.md) page for the full December list with hours and directions.
 
 ![QR code for this page](.attachments/winter-wonderfest-qr.png)
 
