@@ -4,10 +4,24 @@
 
 What the venues are posting about the Art Hop, newest first. Follow the hop on Instagram at [@warehousedistrictarthop](https://www.instagram.com/warehousedistrictarthop/).
 
-*Last updated Saturday, November 7, 2026. Updated daily in the week before each hop.*
+*Last updated Friday, November 27, 2026. Updated daily in the week before each hop.*
+
+## December hop — Winter Wonderfest, Saturday, December 5
+
+- **Tue Nov 24 — [@hotteesevents](https://www.instagram.com/hotteesevents/)** (Reel): skip the overwhelming fairgrounds market — Hot Tees is partnering with CreativiTee and Rofe Designs of Salem for a Dec 5 holiday gift-making experience at the hop, 11am–5pm: DIY stockings, holiday hats, and shirts. [View on Instagram](https://www.instagram.com/reel/DgIhwUlB6TG/)
+  <img src=".attachments/mentions/2026-12-hot-tees-creativitee-reel.jpg" alt="The Hot Tees crew in Santa hats making holiday crafts" width="360">
+- **Mon Nov 23 — [@openeugene](https://www.instagram.com/openeugene/)**: a toast to all the community work that has happened this year, at the Open Eugene Holiday Gathering at Westish during the hop. [View on Instagram](https://www.instagram.com/p/DgFuf9yiFiI/)
+- **Fri Nov 20 — [@shanna_trumbly_art](https://www.instagram.com/shanna_trumbly_art/)**: Winter Wonderfest at Viking Brewing — 22 talented Oregon artists and makers, with live music, food, craft brews, and holiday cheer, Dec 5 & 6. [View on Instagram](https://www.instagram.com/p/Df-08rbDzZd/)
+  <img src=".attachments/mentions/2026-12-shanna-viking-makers.jpg" alt="Winter WonderFest, Warehouse District Wide Art Hop Makers Market" width="360">
+- **Mon Nov 16 — [Shanna Trumbly](https://www.facebook.com/reel/871658782702281/)** (Facebook) (Reel): the Winter Wonderfest promo video — a warehouse-wide Art Hop makers market hosted by Viking Brewing, Dec 5 & 6, 11–5. [View on Facebook](https://www.facebook.com/reel/871658782702281/)
+  <img src=".attachments/mentions/2026-12-shanna-wonderfest-fb.jpg" alt="Winter WonderFest illustration for Viking Brewing: an owl and a rabbit among poinsettias" width="360">
+- **Thu Nov 12 — [@shanna_trumbly_art](https://www.instagram.com/shanna_trumbly_art/)** (Reel): Winter Wonderfest — a Warehouse-Wide Art Hop & Makers Market, Dec 5 & 6, 11–5, at Viking Brewing, The Oblivion Gallery, Caffe Pacori, Blunt Graffix, and Curious Collective. [View on Instagram](https://www.instagram.com/reel/DfqHhD0BlEp/)
+  <img src=".attachments/mentions/2026-12-shanna-wonderfest-reel.jpg" alt="Winter WonderFest poster: December 5th and 6th, 11 to 5" width="360">
 
 ## November hop — Saturday, November 7
 
+- **Sun Nov 8 — [@hotteesevents](https://www.instagram.com/hotteesevents/)** (Reel): thanks to everyone who visited Hot Tees for the November hop, and a huge thanks to RNance Design. [View on Instagram](https://www.instagram.com/reel/DffP06Dzp7R/)
+  <img src=".attachments/mentions/2026-11-hot-tees-thanks-reel.jpg" alt="A round metal Art Hop sign with a leaping rabbit" width="360">
 - **Sat Nov 7 — [@warehousedistrictarthop](https://www.instagram.com/warehousedistrictarthop/)**: the TLDR hours graphic — a quick visual reference for each venue's open hours today. [View on Instagram](https://www.instagram.com/p/DfcwhPHASlV/)
 - **Sat Nov 7 — [@judturner](https://www.instagram.com/judturner/)**: Art Hop day in the Westside Warehouse District — a map to find your way around the venues and happenings. [View on Instagram](https://www.instagram.com/p/DfclKy0kyuX/)
 - **Fri Nov 6 — [@zigzagreusman](https://www.instagram.com/zigzagreusman/)** (Moon Creations): a new banner up just in time for the hop — wares, art, and costumes, 11am–4pm, with a link to the hop map and site. [View on Instagram](https://www.instagram.com/p/Dfar9xqvyTg/)
