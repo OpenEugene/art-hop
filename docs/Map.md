@@ -18,7 +18,7 @@ a:hover .hotspot, a:focus .hotspot { fill: rgba(255,52,10,.15); stroke: #ff340a;
 <a href="Venues/Eugene-Makerspace.md"><circle class="hotspot" cx="310" cy="300" r="22"/><title>Eugene Makerspace - 3890 West 1st Ave, Eugene, OR</title></a>
 <a href="Venues/Spetzler-Designs.md"><circle class="hotspot" cx="1005" cy="522" r="22"/><title>Spetzler Designs - 2100 W Broadway #19, Eugene, OR</title></a>
 <a href="Venues/Blunt-Graffix.md"><circle class="hotspot" cx="360" cy="242" r="22"/><title>Blunt Graffix - 3709 W 1st Ave, Eugene, OR</title></a>
-<a href="Venues/Westish.md"><circle class="hotspot" cx="232" cy="526" r="22"/><title>Westish - 1009 S Bertelsen Rd, Eugene, OR</title></a>
+<a href="Venues/Westish.md"><circle class="hotspot" cx="272" cy="526" r="22"/><title>Westish - 1009 S Bertelsen Rd, Eugene, OR</title></a>
 <a href="Venues/Viking-Brewing.md"><circle class="hotspot" cx="119" cy="394" r="22"/><title>Viking Brewing - 520 Commercial St, Eugene, OR</title></a>
 </svg>
 
