@@ -2,6 +2,8 @@
 
 # Map
 
+![Winter Wonderfest — A Warehouse-Wide Art Hop & Makers Market](.attachments/wwf-banner.jpg)
+
 The December Art Hop is part of Winter Wonderfest weekend, Saturday December 5 and Sunday December 6. There is no printed map this month; the stops are numbered in the order of the list below. Tap a numbered circle on the map to open that venue's page. Directions links below open Google Maps with the address already filled in.
 
 <style>
@@ -22,7 +24,7 @@ a:hover .hotspot, a:focus .hotspot { fill: rgba(255,52,10,.15); stroke: #ff340a;
 <a href="Venues/Viking-Brewing.md"><circle class="hotspot" cx="119" cy="394" r="22"/><title>Viking Brewing - 520 Commercial St, Eugene, OR</title></a>
 </svg>
 
-<p><img src=".attachments/peppermint.png" alt="Peppermint candy" width="24" height="24" style="vertical-align:-5px"> <strong>Map key:</strong> a peppermint marks a venue open both Saturday and Sunday. Stops without a peppermint are open Saturday only.</p>
+<p><img src=".attachments/peppermint.png" alt="Peppermint candy" width="24" height="24" style="vertical-align:-5px"> <strong>Map key:</strong> venues open both Saturday and Sunday have a peppermint candy border around their dot on the map, and a peppermint beside their name in the list below. Stops without a peppermint are open Saturday only.</p>
 
 - **1. [Eugene Textile Center](Venues/Eugene-Textile-Center.md)** — 2750 Roosevelt Blvd, Eugene, OR · Sat 10am to 5:30pm · Sun closed · [Directions](https://www.google.com/maps/dir/?api=1&destination=2750+Roosevelt+Blvd%2C+Eugene%2C+OR)
 - **2. [The Oblivion Gallery](Venues/The-Oblivion-Gallery.md)** <img src=".attachments/peppermint.png" alt="Open both Saturday and Sunday" width="18" height="18" style="vertical-align:-3px"> — 3923 Cross St, Eugene, OR · Sat & Sun 11am to 5pm · [Directions](https://www.google.com/maps/dir/?api=1&destination=3923+Cross+St%2C+Eugene%2C+OR)

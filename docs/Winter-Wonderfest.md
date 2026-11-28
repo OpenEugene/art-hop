@@ -27,7 +27,7 @@ Shop local. Celebrate art. Support makers. Gather in community.
 
 520 Commercial St., Eugene
 
-Enjoy two festive days of holiday shopping with 22 local artists and makers, live music, delicious food, craft brews, and a FREE photo booth complete with festive props for friends and family to enjoy!
+Enjoy two festive days of holiday shopping with 22 local artists and makers, live music, delicious food, craft brews, and a photo booth complete with festive props for friends and family to enjoy!
 
 ### [Blunt Graffix](Venues/Blunt-Graffix.md)
 
