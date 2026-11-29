@@ -4,10 +4,11 @@
 
 What the venues are posting about the Art Hop, newest first. Follow the hop on Instagram at [@warehousedistrictarthop](https://www.instagram.com/warehousedistrictarthop/).
 
-*Last updated Friday, November 27, 2026. Updated daily in the week before each hop.*
+*Last updated Sunday, November 29, 2026. Updated daily in the week before each hop.*
 
 ## December hop — Winter Wonderfest, Saturday, December 5
 
+- **Sat Nov 28 — [@warehousedistrictarthop](https://www.instagram.com/warehousedistrictarthop/)**: Winter Wonderfest is one week away — a special collaboration weekend with Shanna Trumbly, with curated local artist market pop-ups, live music, kids activities, a photo booth, food trucks, and s'mores, Dec 5 & 6, 11–5. [View on Instagram](https://www.instagram.com/p/DgS6xtgACrc/)
 - **Tue Nov 24 — [@hotteesevents](https://www.instagram.com/hotteesevents/)** (Reel): skip the overwhelming fairgrounds market — Hot Tees is partnering with CreativiTee and Rofe Designs of Salem for a Dec 5 holiday gift-making experience at the hop, 11am–5pm: DIY stockings, holiday hats, and shirts. [View on Instagram](https://www.instagram.com/reel/DgIhwUlB6TG/)
   <img src=".attachments/mentions/2026-12-hot-tees-creativitee-reel.jpg" alt="The Hot Tees crew in Santa hats making holiday crafts" width="360">
 - **Mon Nov 23 — [@openeugene](https://www.instagram.com/openeugene/)**: a toast to all the community work that has happened this year, at the Open Eugene Holiday Gathering at Westish during the hop. [View on Instagram](https://www.instagram.com/p/DgFuf9yiFiI/)
