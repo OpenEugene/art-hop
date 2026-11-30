@@ -4,10 +4,13 @@
 
 What the venues are posting about the Art Hop, newest first. Follow the hop on Instagram at [@warehousedistrictarthop](https://www.instagram.com/warehousedistrictarthop/).
 
-*Last updated Sunday, November 29, 2026. Updated daily in the week before each hop.*
+*Last updated Monday, November 30, 2026. Updated daily in the week before each hop.*
 
 ## December hop — Winter Wonderfest, Saturday, December 5
 
+- **Sun Nov 29 — [@tswco](https://www.instagram.com/tswco/)**: an invite to Eugene and Springfield friends to come to Winter WonderFest on Dec 5 & 6, hop between spots, and find gifts made by local folks, with photos of the Art Hop sign and the WonderFest poster in a storefront window. [View on Instagram](https://www.instagram.com/p/DgVvRrBEj2U/)
+- **Sun Nov 29 — [Renee Mahni](https://www.facebook.com/renee.mahni/)** (Facebook): a Winter Sock Drive for local nonprofit Raven starts at The Oblivion Gallery, running all of December and January, and kicks off at Winter Wonderfest. [View on Facebook](https://www.facebook.com/renee.mahni/posts/pfbid0RkFBe5HCLYt6frZgMfahHhKygohtRSteA1MjSbhwuCW55oAp3m1FQ9Bn1Gk7vzt7l)
+- **Sat Nov 28 — [Sarah Haley](https://www.facebook.com/groups/1073236396194238/permalink/3399018803615974/)** (Facebook): one week to go — hosting the first Winter Wonderfest collaboration between Shanna Trumbly and The Art Hop, with vendor markets at a few locations and special offerings throughout. [View on Facebook](https://www.facebook.com/groups/1073236396194238/permalink/3399018803615974/)
 - **Sat Nov 28 — [@warehousedistrictarthop](https://www.instagram.com/warehousedistrictarthop/)**: Winter Wonderfest is one week away — a special collaboration weekend with Shanna Trumbly, with curated local artist market pop-ups, live music, kids activities, a photo booth, food trucks, and s'mores, Dec 5 & 6, 11–5. [View on Instagram](https://www.instagram.com/p/DgS6xtgACrc/)
 - **Tue Nov 24 — [@hotteesevents](https://www.instagram.com/hotteesevents/)** (Reel): skip the overwhelming fairgrounds market — Hot Tees is partnering with CreativiTee and Rofe Designs of Salem for a Dec 5 holiday gift-making experience at the hop, 11am–5pm: DIY stockings, holiday hats, and shirts. [View on Instagram](https://www.instagram.com/reel/DgIhwUlB6TG/)
   <img src=".attachments/mentions/2026-12-hot-tees-creativitee-reel.jpg" alt="The Hot Tees crew in Santa hats making holiday crafts" width="360">
