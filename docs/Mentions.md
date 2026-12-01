@@ -4,10 +4,12 @@
 
 What the venues are posting about the Art Hop, newest first. Follow the hop on Instagram at [@warehousedistrictarthop](https://www.instagram.com/warehousedistrictarthop/).
 
-*Last updated Monday, November 30, 2026. Updated daily in the week before each hop.*
+*Last updated Tuesday, December 1, 2026. Updated daily in the week before each hop.*
 
 ## December hop — Winter Wonderfest, Saturday, December 5
 
+- **Mon Nov 30 — [@vikingbrewingco](https://www.instagram.com/vikingbrewingco/)**: the live music lineup for Winter WonderFest at Viking — Saturday: The Fat Dandelions at 11am, Barncats at 1pm, Way Far Yonder at 3pm; Sunday: Brian QTN at 11am, The Mistletones at 1pm, and the Hillsinger Cello Duo at 2:30pm. [View on Instagram](https://www.instagram.com/p/DgYdUWTSBy9/)
+- **Mon Nov 30 — [@warehousedistrictarthop](https://www.instagram.com/warehousedistrictarthop/)**: a Happy Monday preview of this weekend in the Warehouse District — a weekend-long event packed with local artists, live music, food trucks, hands-on crafts, and more, with full details on the website. [View on Instagram](https://www.instagram.com/p/DgX8F6FgslY/)
 - **Sun Nov 29 — [@tswco](https://www.instagram.com/tswco/)**: an invite to Eugene and Springfield friends to come to Winter WonderFest on Dec 5 & 6, hop between spots, and find gifts made by local folks, with photos of the Art Hop sign and the WonderFest poster in a storefront window. [View on Instagram](https://www.instagram.com/p/DgVvRrBEj2U/)
 - **Sun Nov 29 — [Renee Mahni](https://www.facebook.com/renee.mahni/)** (Facebook): a Winter Sock Drive for local nonprofit Raven starts at The Oblivion Gallery, running all of December and January, and kicks off at Winter Wonderfest. [View on Facebook](https://www.facebook.com/renee.mahni/posts/pfbid0RkFBe5HCLYt6frZgMfahHhKygohtRSteA1MjSbhwuCW55oAp3m1FQ9Bn1Gk7vzt7l)
 - **Sat Nov 28 — [Sarah Haley](https://www.facebook.com/groups/1073236396194238/permalink/3399018803615974/)** (Facebook): one week to go — hosting the first Winter Wonderfest collaboration between Shanna Trumbly and The Art Hop, with vendor markets at a few locations and special offerings throughout. [View on Facebook](https://www.facebook.com/groups/1073236396194238/permalink/3399018803615974/)
