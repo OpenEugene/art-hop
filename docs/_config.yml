@@ -25,6 +25,15 @@ wikidown:
   root_page: /Home
   layouts:
     /Home: landing
+  # The built-in photo gallery (<wikidown-gallery>), loaded on every page.
+  # See https://wikidown.org/Getting-Started/Photo-Galleries.html
+  web_components:
+    modules:
+      - /assets/components/wikidown-gallery.js
+    styles:
+      - /assets/components/wikidown-gallery.css
+    tags:
+      - wikidown-gallery
 
 markdown: kramdown
 kramdown:
