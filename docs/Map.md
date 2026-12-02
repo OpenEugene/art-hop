@@ -22,6 +22,7 @@ a:hover .hotspot, a:focus .hotspot { fill: rgba(255,52,10,.15); stroke: #ff340a;
 <a href="Venues/Blunt-Graffix.md"><circle class="hotspot" cx="360" cy="242" r="22"/><title>Blunt Graffix - 3709 W 1st Ave, Eugene, OR</title></a>
 <a href="Venues/Westish.md"><circle class="hotspot" cx="272" cy="526" r="22"/><title>Westish - 1009 S Bertelsen Rd, Eugene, OR</title></a>
 <a href="Venues/Viking-Brewing.md"><circle class="hotspot" cx="119" cy="394" r="22"/><title>Viking Brewing - 520 Commercial St, Eugene, OR</title></a>
+<a href="Venues/Manifestation.md"><circle class="hotspot" cx="404" cy="248" r="22"/><title>Manifestation - 3675 W 1st Ave, Eugene, OR</title></a>
 </svg>
 
 <p><img src=".attachments/peppermint.png" alt="Peppermint candy" width="24" height="24" style="vertical-align:-5px"> <strong>Map key:</strong> venues open both Saturday and Sunday have a peppermint candy border around their dot on the map, and a peppermint beside their name in the list below. Stops without a peppermint are open Saturday only.</p>
@@ -36,3 +37,4 @@ a:hover .hotspot, a:focus .hotspot { fill: rgba(255,52,10,.15); stroke: #ff340a;
 - **8. [Blunt Graffix](Venues/Blunt-Graffix.md)** <img src=".attachments/peppermint.png" alt="Open both Saturday and Sunday" width="18" height="18" style="vertical-align:-3px"> — 3709 W 1st Ave, Eugene, OR · Sat & Sun 11am to 5pm · [Directions](https://www.google.com/maps/dir/?api=1&destination=3709+W+1st+Ave%2C+Eugene%2C+OR)
 - **9. [Westish](Venues/Westish.md)** — 1009 S Bertelsen Rd, Eugene, OR · Sat 12pm to 5pm · Sun closed · Home of the Open Eugene Holiday Party · [Directions](https://www.google.com/maps/dir/?api=1&destination=1009+S+Bertelsen+Rd%2C+Eugene%2C+OR)
 - **10. [Viking Brewing](Venues/Viking-Brewing.md)** <img src=".attachments/peppermint.png" alt="Open both Saturday and Sunday" width="18" height="18" style="vertical-align:-3px"> — 520 Commercial St, Eugene, OR · Sat & Sun 11am to 5pm · [Directions](https://www.google.com/maps/dir/?api=1&destination=520+Commercial+St%2C+Eugene%2C+OR)
+- **11. [Manifestation](Venues/Manifestation.md)** — 3675 W 1st Ave, Eugene, OR · Sat 11am to 10pm · Sun closed · [Directions](https://www.google.com/maps/dir/?api=1&destination=3675+W+1st+Ave%2C+Eugene%2C+OR)
