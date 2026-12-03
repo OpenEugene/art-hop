@@ -4,10 +4,15 @@
 
 What the venues are posting about the Art Hop, newest first. Follow the hop on Instagram at [@warehousedistrictarthop](https://www.instagram.com/warehousedistrictarthop/).
 
-*Last updated Wednesday, December 2, 2026. Updated daily in the week before each hop.*
+*Last updated Thursday, December 3, 2026. Updated daily in the week before each hop.*
 
 ## December hop — Winter Wonderfest, Saturday, December 5
 
+- **Wed Dec 2 — [@mooncreationsllc](https://www.instagram.com/mooncreationsllc/)** (Reel): the Moon Creations makers at Curious Collective preview the last Warehouse District Art Hop of the year this weekend, with merch, hot cocoa and cider, cotton candy, and ornament making, plus 10% off one item for sharing the reel as a story. [View on Instagram](https://www.instagram.com/reel/DgdyarzxN8K/)
+- **Wed Dec 2 — [@hotteesevents](https://www.instagram.com/hotteesevents/)** (Reel): Hot Tees details its Saturday-only holiday gift-making experience at Winter Wonderfest, with prices for Santa hats, stockings, and shirts, creative help on hand, and Stretch Food Truck serving pizza outside. [View on Instagram](https://www.instagram.com/reel/DgdQ18rB_zl/)
+- **Wed Dec 2 — [@stretchfoodtruck](https://www.instagram.com/stretchfoodtruck/)**: Stretch Food Truck will be at Hot Tees on December 5 from 11am to 2pm, sharing a photo of the Winter WonderFest flyer. [View on Instagram](https://www.instagram.com/p/DgdSQ_fPMOj/)
+- **Wed Dec 2 — [@caffepacori](https://www.instagram.com/caffepacori/)**: Caffe Pacori previews Winter WonderFest this Saturday and Sunday, welcoming eight artists and makers plus the Only Yolking food truck, open Saturday 9–5 and Sunday 11–5. [View on Instagram](https://www.instagram.com/p/Dgc-0AQNvhX/)
+- **Wed Dec 2 — [@jmawoodstudio](https://www.instagram.com/jmawoodstudio/)**: Jason Adrian of JMA Wood Studio looks forward to the holiday market at Caffe Pacori this weekend as part of the Art Hop, showing a sculptural bandsaw box he will have for sale. [View on Instagram](https://www.instagram.com/p/Dgc5Op-mxds/)
 - **Tue Dec 2 — [@mollymaeloves](https://www.instagram.com/mollymaeloves/)** (Reel): a "three more sleeps" countdown to Winter Wonderfest, tagging Blunt Graffix and the Art Hop. [View on Instagram](https://www.instagram.com/reel/Dgcwfm-BUsm/)
 - **Mon Dec 1 — [@qtntity](https://www.instagram.com/qtntity/)**: Brian QTN shares the Winter WonderFest live music lineup at Viking Brewing for Dec 5 & 6, where he plays instrumental guitar on Sunday at 11am, along with makers market photos. [View on Instagram](https://www.instagram.com/p/Dgbz9RnlD13/)
 - **Mon Dec 1 — [@theeugenecal](https://www.instagram.com/theeugenecal/)**: the Eugene Calendar's Top Picks This Week lists the Winter Wonderfest Warehouse District Art Hop on Saturday, Dec 5 (and Sunday) among its early December picks. [View on Instagram](https://www.instagram.com/p/DgbrDxrN8hk/)
