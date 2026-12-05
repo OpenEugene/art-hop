@@ -1,74 +1,38 @@
 # Winter Wonderfest
 
-![Winter Wonderfest poster](.attachments/winter-wonderfest.jpg)
+![Winter Wonderfest — A Warehouse-Wide Art Hop & Makers Market](.attachments/wwf-banner.jpg)
 
-**A Warehouse-Wide Art Hop & Makers Market!**
+The December Art Hop is part of Winter Wonderfest weekend, Saturday December 5 and Sunday December 6. There is no printed map this month; the stops are numbered in the order of the list below. Tap a numbered circle on the map to open that venue's page. Directions links below open Google Maps with the address already filled in.
 
-Come celebrate the season with us as Eugene's Warehouse District transforms into a festive wonderland of art, creativity, community, and holiday cheer!
+<style>
+.hotspot { fill: rgba(0,0,0,0); stroke: rgba(0,0,0,0); stroke-width: 2; cursor: pointer; }
+a:hover .hotspot, a:focus .hotspot { fill: rgba(255,52,10,.15); stroke: #ff340a; }
+</style>
+<svg viewBox="0 0 1182 588" role="img" aria-label="December Art Hop map, Winter Wonderfest weekend, Saturday December 5 and Sunday December 6 2026. Tap a numbered circle to open that venue's page." style="width:100%;height:auto;border:1px solid #e3e3e3;border-radius:6px">
+<image href=".attachments/maps/2026-12-map.jpg" x="0" y="0" width="1182" height="588"/>
+<a href="Venues/Eugene-Textile-Center.md"><circle class="hotspot" cx="722" cy="97" r="22"/><title>Eugene Textile Center - 2750 Roosevelt Blvd, Eugene, OR</title></a>
+<a href="Venues/The-Oblivion-Gallery.md"><circle class="hotspot" cx="283" cy="120" r="22"/><title>The Oblivion Gallery - 3923 Cross St, Eugene, OR</title></a>
+<a href="Venues/Caffe-Pacori.md"><circle class="hotspot" cx="436" cy="356" r="22"/><title>Caffe Pacori - 255 Wallis St, Eugene, OR</title></a>
+<a href="Venues/Curious-Collective.md"><circle class="hotspot" cx="505" cy="504" r="22"/><title>Curious Collective - 1090 Bailey Hill Rd, Ste I, Eugene, OR</title></a>
+<a href="Venues/Hot-Tees.md"><circle class="hotspot" cx="800" cy="94" r="22"/><title>Hot Tees - 2633 Roosevelt Blvd, Eugene, OR</title></a>
+<a href="Venues/Eugene-Makerspace.md"><circle class="hotspot" cx="310" cy="300" r="22"/><title>Eugene Makerspace - 3890 West 1st Ave, Eugene, OR</title></a>
+<a href="Venues/Spetzler-Designs.md"><circle class="hotspot" cx="1005" cy="522" r="22"/><title>Spetzler Designs - 2100 W Broadway #19, Eugene, OR</title></a>
+<a href="Venues/Blunt-Graffix.md"><circle class="hotspot" cx="360" cy="242" r="22"/><title>Blunt Graffix - 3709 W 1st Ave, Eugene, OR</title></a>
+<a href="Venues/Westish.md"><circle class="hotspot" cx="272" cy="526" r="22"/><title>Westish - 1009 S Bertelsen Rd, Eugene, OR</title></a>
+<a href="Venues/Viking-Brewing.md"><circle class="hotspot" cx="119" cy="394" r="22"/><title>Viking Brewing - 520 Commercial St, Eugene, OR</title></a>
+<a href="Venues/Manifestation.md"><circle class="hotspot" cx="404" cy="248" r="22"/><title>Manifestation - 3675 W 1st Ave, Eugene, OR</title></a>
+</svg>
 
-Join us for two days of holiday magic, featuring local artists and makers, one-of-a-kind gifts, festive shopping, live music, delicious food, and plenty of merriment!
+<p><img src=".attachments/peppermint.png" alt="Peppermint candy" width="24" height="24" style="vertical-align:-5px"> <strong>Map key:</strong> venues open both Saturday and Sunday have a peppermint candy border around their dot on the map, and a peppermint beside their name in the list below. Stops without a peppermint are open Saturday only.</p>
 
-Wander from venue to venue, discover incredible local talent, find treasures for everyone on your list, and soak up the joyful spirit of the season!
-
-![Two makers in holiday hats holding art prints and wrapped gifts](.attachments/wwf-intro-photo.jpg)
-
-**When:** Saturday & Sunday, December 5 & 6, 2026, 11am to 5pm both days
-**Where:** Viking Brewing, Hot Tees, The Oblivion Gallery, Caffe Pacori, Blunt Graffix, and Curious Collective, throughout Eugene's Warehouse District
-
-Bring your friends, bring your family, and come make a little holiday magic with us!
-
-Shop local. Celebrate art. Support makers. Gather in community.
-
-## The venues
-
-### [Viking Brewing](Venues/Viking-Brewing.md)
-
-520 Commercial St., Eugene
-
-Enjoy two festive days of holiday shopping with 22 local artists and makers, live music, delicious food, craft brews, and a photo booth complete with festive props for friends and family to enjoy!
-
-### [Blunt Graffix](Venues/Blunt-Graffix.md)
-
-3709 W 1st Ave, Eugene, OR
-
-Explore the vibrant world of Blunt Graffix, an independent screen-printing studio known for bold pop-culture imagery, collectible prints and experimental printmaking. For both days of Winter Wonderfest, the studio will be joined by nine other incredible artists and makers offering an eclectic selection of art, handcrafted goods and one-of-a-kind holiday gifts.
-
-### [Caffe Pacori](Venues/Caffe-Pacori.md)
-
-255 Wallis Street, Suite 3, Eugene
-
-Step inside Caffè Pacori, a wonderfully eclectic coffee roastery filled with vintage toys, local art, free arcade games, and nostalgic charm. Come warm up with a hot beverage, grab a bite to eat, and discover unique holiday treasures from eight talented local artists and makers!
-
-### [Hot Tees](Venues/Hot-Tees.md)
-
-Saturday only, December 5 · 2633 Roosevelt Blvd, Eugene
-
-Bring the whole family for some festive DIY fun! Hot Tees is partnering with CreativiTee out of Salem for a special, Saturday-only creative experience. Create your own personalized stockings, holiday hats, and shirts using real, hand-cut screen-printed ink. All ages and skill levels are welcome. Come make something special, get creative, and leave with something uniquely yours!
-
-### [The Oblivion Gallery](Venues/The-Oblivion-Gallery.md)
-
-3925 Cross Street, Eugene
-
-Explore the imaginative world of Oblivion Gallery, featuring sculptural works by Jud Turner and Renee Mahni, alongside special guest artist Erin Williamson. Gather around the fire pit for s'more-making and a little holiday magic the whole family can enjoy!
-
-### [Curious Collective](Venues/Curious-Collective.md)
-
-1090 Bailey Hill Rd, Ste I, Eugene
-
-Discover Curious Collective, a multidisciplinary creative workspace where woodworking, photography, jewelry, costuming, and imaginative design come together. Meet the makers, explore their creative space, and discover one-of-a-kind holiday gifts during Winter Wonderfest!
-
-More Art Hop stops are open on Saturday, including Eugene Textile Center, Eugene Makerspace, Spetzler Designs, and Westish, home of the Open Eugene Holiday Gathering. See the [Map](Map.md) page for the full December list with hours and directions.
-
-## Posters
-
-![Winter Wonderfest featured venues and makers poster](.attachments/wwf-venues-and-makers.jpg)
-
-Pixie Honey presents the Pixie Traveling Medicine Show on Saturday, December 5: vending at the Art Hop Market from 11am to 8pm, then Bee Magic at Manifestation (3675 W 1st Ave, Eugene) from 6pm to 10pm, with music by Susanna & the Global Jazz All Stars.
-
-![Pixie Traveling Medicine Show poster, December 5, Eugene](.attachments/pixie-traveling-medicine-show.jpg)
-
----
-
-The Warehouse District Art Hop is a monthly art walk through the studios, galleries, breweries, and shops of west Eugene's Warehouse District. Bike, walk, or drive between venues, meet the artists, and see what the neighborhood is making.
-
-By community, for community.
+- **1. [Eugene Textile Center](Venues/Eugene-Textile-Center.md)** — 2750 Roosevelt Blvd, Eugene, OR · Sat 10am to 5:30pm · Sun closed · [Directions](https://www.google.com/maps/dir/?api=1&destination=2750+Roosevelt+Blvd%2C+Eugene%2C+OR)
+- **2. [The Oblivion Gallery](Venues/The-Oblivion-Gallery.md)** <img src=".attachments/peppermint.png" alt="Open both Saturday and Sunday" width="18" height="18" style="vertical-align:-3px"> — 3923 Cross St, Eugene, OR · Sat & Sun 11am to 5pm · [Directions](https://www.google.com/maps/dir/?api=1&destination=3923+Cross+St%2C+Eugene%2C+OR)
+- **3. [Caffe Pacori](Venues/Caffe-Pacori.md)** <img src=".attachments/peppermint.png" alt="Open both Saturday and Sunday" width="18" height="18" style="vertical-align:-3px"> — 255 Wallis St, Eugene, OR · Sat 9am to 5pm · Sun 11am to 5pm · [Directions](https://www.google.com/maps/dir/?api=1&destination=255+Wallis+St%2C+Eugene%2C+OR)
+- **4. [Curious Collective](Venues/Curious-Collective.md)** <img src=".attachments/peppermint.png" alt="Open both Saturday and Sunday" width="18" height="18" style="vertical-align:-3px"> — 1090 Bailey Hill Rd, Ste I, Eugene, OR · Sat & Sun 11am to 5pm · [Directions](https://www.google.com/maps/dir/?api=1&destination=1090+Bailey+Hill+Rd+Ste+I%2C+Eugene%2C+OR)
+- **5. [Hot Tees](Venues/Hot-Tees.md)** — 2633 Roosevelt Blvd, Eugene, OR · Sat 11am to 5pm · Sun closed · [Directions](https://www.google.com/maps/dir/?api=1&destination=2633+Roosevelt+Blvd%2C+Eugene%2C+OR)
+- **6. [Eugene Makerspace](Venues/Eugene-Makerspace.md)** — 3890 West 1st Ave, Eugene, OR · Sat 1pm to 5pm · Sun closed · [Directions](https://www.google.com/maps/dir/?api=1&destination=3890+West+1st+Ave%2C+Eugene%2C+OR)
+- **7. [Spetzler Designs](Venues/Spetzler-Designs.md)** — 2100 W Broadway #19, Eugene, OR · Sat 10am to 6pm · Sun closed · [Directions](https://www.google.com/maps/dir/?api=1&destination=2100+W+Broadway+%2319%2C+Eugene%2C+OR)
+- **8. [Blunt Graffix](Venues/Blunt-Graffix.md)** <img src=".attachments/peppermint.png" alt="Open both Saturday and Sunday" width="18" height="18" style="vertical-align:-3px"> — 3709 W 1st Ave, Eugene, OR · Sat & Sun 11am to 5pm · [Directions](https://www.google.com/maps/dir/?api=1&destination=3709+W+1st+Ave%2C+Eugene%2C+OR)
+- **9. [Westish](Venues/Westish.md)** — 1009 S Bertelsen Rd, Eugene, OR · Sat 12pm to 5pm · Sun closed · Home of the Open Eugene Holiday Party · [Directions](https://www.google.com/maps/dir/?api=1&destination=1009+S+Bertelsen+Rd%2C+Eugene%2C+OR)
+- **10. [Viking Brewing](Venues/Viking-Brewing.md)** <img src=".attachments/peppermint.png" alt="Open both Saturday and Sunday" width="18" height="18" style="vertical-align:-3px"> — 520 Commercial St, Eugene, OR · Sat & Sun 11am to 5pm · [Directions](https://www.google.com/maps/dir/?api=1&destination=520+Commercial+St%2C+Eugene%2C+OR)
+- **11. [Manifestation](Venues/Manifestation.md)** — 3675 W 1st Ave, Eugene, OR · Sat 11am to 10pm · Sun closed · [Directions](https://www.google.com/maps/dir/?api=1&destination=3675+W+1st+Ave%2C+Eugene%2C+OR)
