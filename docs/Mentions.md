@@ -4,10 +4,13 @@
 
 What the venues are posting about the Art Hop, newest first. Follow the hop on Instagram at [@warehousedistrictarthop](https://www.instagram.com/warehousedistrictarthop/).
 
-*Last updated Friday, December 4, 2026. Updated daily in the week before each hop.*
+*Last updated Saturday, December 5, 2026. Updated daily in the week before each hop.*
 
 ## December hop — Winter Wonderfest, Saturday, December 5
 
+- **Fri Dec 4 — [@thegirlwithkaleidoscopedyes](https://www.instagram.com/thegirlwithkaleidoscopedyes/)** (Reel): Kaleidoscope Dyes invites everyone out to Winter WonderFest this weekend — she will be at Viking Brewing both days, 11–5, with ice-dyed wears, and the reel tours handmade goods from the market's makers. [View on Instagram](https://www.instagram.com/reel/DgjShN1h9re/)
+- **Fri Dec 4 — [@hotteesevents](https://www.instagram.com/hotteesevents/)** (Reel): Hot Tees shows off a fresh batch of merch it printed for Viking Brewing and points everyone to Viking this weekend for the Winter Wonderfest markets, good drinks, and fresh merch. [View on Instagram](https://www.instagram.com/reel/DgicjY7PpSH/)
+- **Fri Dec 4 — [@heidialize](https://www.instagram.com/heidialize/)**: Heidi Alize will be slinging furs and holiday garb at Manifestation on Saturday during Winter WonderFest, a special edition of the Art Hop, with photos of the showroom's vintage clothing and the event flyer. [View on Instagram](https://www.instagram.com/p/Dgh895hGwlg/)
 - **Fri Dec 4 — [Tana Shepard](https://www.facebook.com/tana.shepard.1/)** (Facebook): excited to be part of Winter WonderFest this year, showing her work at Blunt Graffix, and shares the event poster with its venue and maker list. [View on Facebook](https://www.facebook.com/tana.shepard.1/posts/pfbid02T9At1CqY2GBBmTncD729VuYmkQCsiW4ahaNbf6pMn8iwRr8m7SpnNjME8Z9EskQyl)
 - **Thu Dec 3 — [RAVEN-Radical Assistance](https://www.facebook.com/61572229470271/)** (Facebook): "Don't miss the Art Hop and Sock Drive" — RAVEN shares the Winter WonderFest sock drive poster from The Oblivion Gallery, which supports its work with Eugene's vulnerable neighbors. [View on Facebook](https://www.facebook.com/permalink.php?story_fbid=pfbid0adwLRFLVJ6rBqdEyQVCK5BrJsn59A1pcFSyfzesczUgLrPp7DkAWjpxV1QbQwMWal&id=61572229470271)
 - **Thu Dec 3 — [@jmawoodstudio](https://www.instagram.com/jmawoodstudio/)**: Jason Adrian shows three of his bandsaw boxes that will be at Caffe Pacori this weekend for Winter WonderFest, closing with the event flyer. [View on Instagram](https://www.instagram.com/p/Dggr1nQFNbK/)
