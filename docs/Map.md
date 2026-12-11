@@ -2,8 +2,6 @@
 
 # Map
 
-![Winter Wonderfest — A Warehouse-Wide Art Hop & Makers Market](.attachments/wwf-banner.jpg)
-
 The December Art Hop is part of Winter Wonderfest weekend, Saturday December 5 and Sunday December 6. There is no printed map this month; the stops are numbered in the order of the list below. Tap a numbered circle on the map to open that venue's page. Directions links below open Google Maps with the address already filled in.
 
 <style>
