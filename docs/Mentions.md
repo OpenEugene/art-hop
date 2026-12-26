@@ -4,10 +4,15 @@
 
 What the venues are posting about the Art Hop, newest first. Follow the hop on Instagram at [@warehousedistrictarthop](https://www.instagram.com/warehousedistrictarthop/).
 
-*Last updated Saturday, December 5, 2026. Updated daily in the week before each hop.*
+*Last updated Saturday, December 26, 2026. Updated daily in the week before each hop.*
 
 ## December hop — Winter Wonderfest, Saturday, December 5
 
+- **Tue Dec 8 — [@hotteesevents](https://www.instagram.com/hotteesevents/)** (Reel): still buzzing from Saturday's Winter WonderFest, Hot Tees thanks everyone who stopped in to hang out, get creative, and support local makers, with special thanks to Rofe Designs for the custom t-shirt and Santa hat making and to Stretch Food Truck for the pizza. [View on Instagram](https://www.instagram.com/reel/Dgs418FBR8k/)
+- **Sun Dec 6 — [@tswco](https://www.instagram.com/tswco/)**: day two of Winter WonderFest — Todd Walberg recaps s'mores at The Oblivion Gallery, live music, and the arts and crafts at Viking Brewing, Caffe Pacori, and Blunt Graffix. [View on Instagram](https://www.instagram.com/p/DgnoxkXmOVu/)
+- **Sun Dec 6 — [@warehousedistrictarthop](https://www.instagram.com/warehousedistrictarthop/)** (Reel): Winter WonderFest Day 2 — after a wonderful first day, the hop is open until 5pm at five locations: Viking Brewing, The Oblivion Gallery, Caffe Pacori, Blunt Graffix, and Curious Collective. [View on Instagram](https://www.instagram.com/reel/DgnmJuHg1oP/)
+- **Sun Dec 6 — [@mollymaeloves](https://www.instagram.com/mollymaeloves/)**: Molly Mae posts the Sunday schedule graphic for Winter WonderFest day two and invites everyone to hop around The Oblivion Gallery, Caffe Pacori, Blunt Graffix, Viking Brewing, and Curious Collective. [View on Instagram](https://www.instagram.com/p/DgnRCrfhYPr/)
+- **Sat Dec 5 — [@theobliviongallery](https://www.instagram.com/theobliviongallery/)** (Reel): a tour of The Oblivion Gallery for Winter WonderFest weekend — the flight-themed show, Erin Williamson's jewelry birds, and the RAVEN sock drive — inviting everyone out to the hop today and tomorrow. [View on Instagram](https://www.instagram.com/reel/Dgk8QtuvgO_/)
 - **Fri Dec 4 — [@thegirlwithkaleidoscopedyes](https://www.instagram.com/thegirlwithkaleidoscopedyes/)** (Reel): Kaleidoscope Dyes invites everyone out to Winter WonderFest this weekend — she will be at Viking Brewing both days, 11–5, with ice-dyed wears, and the reel tours handmade goods from the market's makers. [View on Instagram](https://www.instagram.com/reel/DgjShN1h9re/)
 - **Fri Dec 4 — [@hotteesevents](https://www.instagram.com/hotteesevents/)** (Reel): Hot Tees shows off a fresh batch of merch it printed for Viking Brewing and points everyone to Viking this weekend for the Winter Wonderfest markets, good drinks, and fresh merch. [View on Instagram](https://www.instagram.com/reel/DgicjY7PpSH/)
 - **Fri Dec 4 — [@heidialize](https://www.instagram.com/heidialize/)**: Heidi Alize will be slinging furs and holiday garb at Manifestation on Saturday during Winter WonderFest, a special edition of the Art Hop, with photos of the showroom's vintage clothing and the event flyer. [View on Instagram](https://www.instagram.com/p/Dgh895hGwlg/)
