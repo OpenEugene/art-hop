@@ -4,7 +4,11 @@
 
 What the venues are posting about the Art Hop, newest first. Follow the hop on Instagram at [@warehousedistrictarthop](https://www.instagram.com/warehousedistrictarthop/).
 
-*Last updated Saturday, December 26, 2026. Updated daily in the week before each hop.*
+*Last updated Thursday, December 31, 2026. Updated daily in the week before each hop.*
+
+## January hop — Saturday, January 2, 2027
+
+- **Wed Dec 30 — [@caffepacori](https://www.instagram.com/caffepacori/)**: Caffe Pacori shares its January lineup — the January 2 Art Hop featuring local artist Kendra Carnes, plus cartoons, craft circle and Only Yolking on January 9, 23 and 30, and the Pacori Swap on January 16. [View on Instagram](https://www.instagram.com/p/DhlREiDNkXH/)
 
 ## December hop — Winter Wonderfest, Saturday, December 5
 
