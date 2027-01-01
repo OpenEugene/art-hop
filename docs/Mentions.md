@@ -4,10 +4,12 @@
 
 What the venues are posting about the Art Hop, newest first. Follow the hop on Instagram at [@warehousedistrictarthop](https://www.instagram.com/warehousedistrictarthop/).
 
-*Last updated Thursday, December 31, 2026. Updated daily in the week before each hop.*
+*Last updated Friday, January 1, 2027. Updated daily in the week before each hop.*
 
 ## January hop — Saturday, January 2, 2027
 
+- **Thu Dec 31 — [@hotteesevents](https://www.instagram.com/hotteesevents/)** (Reel): Hot Tees looks back on 2026 — a new Eugene building, a KLCC interview, partnering with over 160 events, and finding its creative home with the Warehouse District Art Hop — and looks ahead to a bigger 2027. [View on Instagram](https://www.instagram.com/reel/DhpP7BgBLMG/)
+- **Thu Dec 31 — [@caffepacori](https://www.instagram.com/caffepacori/)**: Caffe Pacori kicks off 2027 with a new Kendra Carnes exhibition of pop art, nostalgia and wonderfully weird Furby portraits, open Saturday, January 2, 9–4 for the Art Hop, with pizza from Stretch Food Truck. [View on Instagram](https://www.instagram.com/p/Dhn02I2Rx7r/)
 - **Wed Dec 30 — [@caffepacori](https://www.instagram.com/caffepacori/)**: Caffe Pacori shares its January lineup — the January 2 Art Hop featuring local artist Kendra Carnes, plus cartoons, craft circle and Only Yolking on January 9, 23 and 30, and the Pacori Swap on January 16. [View on Instagram](https://www.instagram.com/p/DhlREiDNkXH/)
 
 ## December hop — Winter Wonderfest, Saturday, December 5
