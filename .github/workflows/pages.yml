@@ -25,4 +25,5 @@ jobs:
     uses: markdav-is/Wikidown/.github/workflows/wiki-pages.yml@main
     with:
       root: docs
-      cli-version: 0.15.0
+      # No cli-version: always the latest Wikidown release. A release that
+      # breaks the site fails this build and leaves the live site as it was.
